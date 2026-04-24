@@ -1,6 +1,6 @@
 import pickle
 import streamlit as st
-import seaborn as sns
+
 import pandas as pd
 import numpy as np
 from sklearn.preprocessing import StandardScaler
